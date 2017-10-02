@@ -21,7 +21,7 @@ If truffle is not installed on your machine follow this tutorial to insall it:
 [Tutorial to setup Truffle.](http://truffleframework.com/boxes/react-uport)
 
 
-## Start the server
+## Run the tests
 To do a light check for bugs:
 ```bash
 $ testrpc
